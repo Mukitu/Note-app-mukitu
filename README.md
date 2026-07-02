@@ -1,17 +1,24 @@
-# notes_app
+# Notes Management App
 
-A new Flutter project.
+A simple Notes app built with Flutter and Cloud Firestore. Supports Create, Read, Update, and Delete (CRUD) operations on notes.
 
-## Getting Started
+## Features
+- Create a note (title + description)
+- View all notes in a list
+- Edit an existing note
+- Delete a note
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Cloud Firestore
+- Firebase Core
 
-A few resources to get you started if this is your first Flutter project:
+## Setup
+```bash
+flutter pub get
+flutterfire configure
+flutter run
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Mukitu — Ostad Module 6 Assignment
