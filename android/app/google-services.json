@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1064177608423",
+    "project_id": "notes-app-mukitu",
+    "storage_bucket": "notes-app-mukitu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1064177608423:android:20938d6c276230d918a442",
+        "android_client_info": {
+          "package_name": "com.example.notes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzNlVPIq-weOFTs_Vh0j-1IinD36-7QNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
